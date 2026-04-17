@@ -37,9 +37,11 @@ app.use('/transactions',transactionRoute);
 
 const server = http.createServer(app);
 
-server.listen(port, function(){
-    console.log('app listening on port: '+port);
-});
+if (process.env.NODE_ENV !== 'test') {
+  server.listen(port, function(){
+      console.log('app listening on port: '+port);
+  });
+}
 
 const getUniqueID = () => {
     const s4 = () =>
