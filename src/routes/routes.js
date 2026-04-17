@@ -10,6 +10,7 @@ import HomePage from '../HomePage.js';
 import EditCampaign from '../EditCampaign.js';
 
 import NFTPage from '../pages/NFT/index.js';
+import NFTStats from '../components/NFTStats';
 
 import UpdateNft from '../UpdateNft.js';
 import CreateNFT from '../pages/NFT/CreateNFT.js';
@@ -52,6 +53,7 @@ const routes = () => (
         <Route path="/dashboard/campaigns" element={<CampaignPage />} />
         <Route path="/dashboard/campaigns/edit/:id" element={<EditCampaign />} />
         <Route path="/dashboard/nfts" element={<NFTPage />} />
+        <Route path="/dashboard/nft-stats" element={<NFTStats />} />
         <Route path="/dashboard/nfts/create" element={<CreateNFT />} />
         <Route path="/dashboard/nfts/update/:id" element={<UpdateNft />} />
         <Route path="/dashboard/campaigns/create" element={<CreateCampaign />} />

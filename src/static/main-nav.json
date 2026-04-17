@@ -5,6 +5,11 @@
     "path": "/dashboard/nfts"
   },
   {
+    "pathName": "NFT Stats",
+    "count": false,
+    "path": "/dashboard/nft-stats"
+  },
+  {
     "pathName": "Launchpad",
     "count": "campaigns",
     "path": "/dashboard/campaigns"

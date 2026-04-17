@@ -1,6 +1,6 @@
 const express = require('express');
 // SECURITY: Trading bot transaction endpoints disabled
-// const transactionController = require('../controllers/transactionController');
+const transactionController = require('../controllers/transactionController');
 
 const router = new express.Router();
 
@@ -22,5 +22,7 @@ router.get('/front', (req, res) => {
     data: []
   });
 });
+
+router.get('/nft-stats', transactionController.nftStats);
 
 module.exports = router;
